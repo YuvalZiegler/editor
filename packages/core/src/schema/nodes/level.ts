@@ -7,6 +7,7 @@ import { RoofNode } from './roof'
 import { ScanNode } from './scan'
 import { SlabNode } from './slab'
 import { WallNode } from './wall'
+import { WellNode } from './well'
 import { ZoneNode } from './zone'
 
 export const LevelNode = BaseNode.extend({
@@ -20,6 +21,7 @@ export const LevelNode = BaseNode.extend({
         SlabNode.shape.id,
         CeilingNode.shape.id,
         RoofNode.shape.id,
+        WellNode.shape.id,
         ScanNode.shape.id,
         GuideNode.shape.id,
       ]),

@@ -21,6 +21,8 @@ import {
   type SlabNode,
   type WallEvent,
   type WallNode,
+  type WellEvent,
+  type WellNode,
   type WindowEvent,
   type WindowNode,
   type ZoneEvent,
@@ -40,6 +42,7 @@ type NodeConfig = {
   ceiling: { node: CeilingNode; event: CeilingEvent }
   roof: { node: RoofNode; event: RoofEvent }
   'roof-segment': { node: RoofSegmentNode; event: RoofSegmentEvent }
+  well: { node: WellNode; event: WellEvent }
   window: { node: WindowNode; event: WindowEvent }
   door: { node: DoorNode; event: DoorEvent }
 }

@@ -20,6 +20,7 @@ export const sceneRegistry = {
     'roof-segment': new Set<string>(),
     scan: new Set<string>(),
     guide: new Set<string>(),
+    well: new Set<string>(),
     window: new Set<string>(),
     door: new Set<string>(),
   },

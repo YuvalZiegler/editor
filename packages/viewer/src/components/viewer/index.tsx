@@ -7,6 +7,7 @@ import {
   RoofSystem,
   SlabSystem,
   WallSystem,
+  WellSystem,
   WindowSystem,
 } from '@pascal-app/core'
 import { Bvh } from '@react-three/drei'
@@ -140,6 +141,7 @@ const Viewer: React.FC<ViewerProps> = ({
       <RoofSystem />
       <SlabSystem />
       <WallSystem />
+      <WellSystem />
       <WindowSystem />
       <ZoneSystem />
       <PostProcessing />

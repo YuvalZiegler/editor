@@ -27,6 +27,7 @@ export const tools: ToolConfig[] = [
   { id: 'roof', iconSrc: '/icons/roof.png', label: 'Gable Roof' },
   { id: 'door', iconSrc: '/icons/door.png', label: 'Door' },
   { id: 'window', iconSrc: '/icons/window.png', label: 'Window' },
+  { id: 'well', iconSrc: '/icons/well.png', label: 'Well' },
   { id: 'zone', iconSrc: '/icons/zone.png', label: 'Zone' },
 ]
 

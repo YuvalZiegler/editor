@@ -29,6 +29,7 @@ export type StructureTool =
   | 'stair'
   | 'item'
   | 'zone'
+  | 'well'
   | 'window'
   | 'door'
 
