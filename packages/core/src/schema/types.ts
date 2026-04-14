@@ -11,6 +11,7 @@ import { ScanNode } from './nodes/scan'
 import { SiteNode } from './nodes/site'
 import { SlabNode } from './nodes/slab'
 import { WallNode } from './nodes/wall'
+import { WellNode } from './nodes/well'
 import { WindowNode } from './nodes/window'
 import { ZoneNode } from './nodes/zone'
 
@@ -27,6 +28,7 @@ export const AnyNode = z.discriminatedUnion('type', [
   RoofSegmentNode,
   ScanNode,
   GuideNode,
+  WellNode,
   WindowNode,
   DoorNode,
 ])

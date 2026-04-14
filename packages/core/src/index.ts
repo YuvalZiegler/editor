@@ -15,6 +15,7 @@ export type {
   SiteEvent,
   SlabEvent,
   WallEvent,
+  WellEvent,
   WindowEvent,
   ZoneEvent,
 } from './events/bus'
@@ -55,5 +56,6 @@ export { ItemSystem } from './systems/item/item-system'
 export { RoofSystem } from './systems/roof/roof-system'
 export { SlabSystem } from './systems/slab/slab-system'
 export { WallSystem } from './systems/wall/wall-system'
+export { WellSystem } from './systems/well/well-system'
 export { WindowSystem } from './systems/window/window-system'
 export { isObject } from './utils/types'

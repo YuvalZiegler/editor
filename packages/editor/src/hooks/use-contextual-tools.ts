@@ -16,7 +16,7 @@ export function useContextualTools() {
     }
 
     // Default tools when nothing is selected
-    const defaultTools: StructureTool[] = ['wall', 'slab', 'ceiling', 'roof', 'door', 'window']
+    const defaultTools: StructureTool[] = ['wall', 'slab', 'ceiling', 'roof', 'door', 'window', 'well']
 
     if (selection.selectedIds.length === 0) {
       return defaultTools
